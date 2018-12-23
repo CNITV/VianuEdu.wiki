@@ -24,7 +24,7 @@ Pentru a rula VianuEdu, este necesar doar rularea fișierului .jar sau .exe
 
 Când deschideți VianuEdu, veți intra în fereastra de autentificare.
 
-![Fereastra de autentificare.](autentificare.png)
+![Fereastra de autentificare.](http://vianuedu.lbi.ro/img/autentificare.png)
 
 Pentru a vă loga cu un cont creat anterior sau cu un cont creat de către unul dintre administratorii VianuEdu, inserați ID-ul utilizatorului și parola
 în căsuțele corespunzătoare și apoi apăsați pe butonul "Autentificare".
@@ -33,7 +33,7 @@ Pentru a vă loga cu un cont creat anterior sau cu un cont creat de către unul 
 
 În tab-ul de înregistrare, veți găsi următorul formular:
 
-![Formularul de înregistrare.](inregistrare.png)
+![Formularul de înregistrare.](http://vianuedu.lbi.ro/img/inregistrare.png)
 
 Completați-l cu informațiile corespunzătoare și apăsați pe butonul "Înregistrare" pentru a finaliza procesul de înregistrare.
 Trebuie menționat faptul că acest proces, ca multe alte procese din VianuEdu, necesită conexiune la Internet.
@@ -42,7 +42,7 @@ Trebuie menționat faptul că acest proces, ca multe alte procese din VianuEdu, 
 
 ## Alegere materie
 
-![Meniu de selectare pentru materie](meniu.png)
+![Meniu de selectare pentru materie](http://vianuedu.lbi.ro/img/meniu.png)
 
 **ATENȚIE!**
 VianuEdu în viitor va putea, potențial, să suporte mai multe materii de studiu. Momentan, doar materia de geografie este disponibilă.
@@ -61,27 +61,27 @@ Vom începe cu meniul pentru elev.
 
 Meniul principal pentru elev arată în acest fel:
 
-![Meniul pentru elev.](elev.png)
+![Meniul pentru elev.](http://vianuedu.lbi.ro/img/elev.png)
 
 - Butonul "Meniu" vă va întoarce la secțiunea de alegere a materiei.
 - Butonul "Exerciții" vă va afișa toate exercițiile disponibile pentru o specifică clasă în fereastra de conținut pe dreapta.
 - Butonul "Teste" vă va afișa toate testele pe care trebuie să le dați în acest moment. Trebuie menționat faptul că nu va apărea niciun test din viitor sau trecut în fereastra de conținut, doar testele disponibil de dat în acel moment.
 - Butonul "Profil vă va duce la fereastra de profil. Aceasta conține informații despre contul dumneavoastră, notele anterioare și opțiunea de a schimba parola. Această secție este exclusivă elevilor.
 
-![Profilul.](profil_elev.png)
+![Profilul.](http://vianuedu.lbi.ro/img/profil_elev.png)
 
 ### Profesor
 
-Meniul principal pentru elev arată în acest fel:
+Meniul principal pentru profesor arată în acest fel:
 
-![Meniul pentru elev.](profil_prof.png)
+![Meniul pentru profesor.](http://vianuedu.lbi.ro/img/meniu_prof.png)
 
 - Butonul "Meniu" vă va întoarce la secțiunea de alegere a materiei.
 - Butonul "Exerciții" vă va afișa toate exercițiile disponibile pentru o specifică clasă în fereastra de conținut pe dreapta.
 - Butonul "Teste" vă va afișa toate testele pe care trebuie să le dați în acest moment. Trebuie menționat faptul că nu va apărea niciun test din viitor sau trecut în fereastra de conținut, doar testele disponibil de dat în acel moment. Trebuie menționat, de asemenea, că în majoritatea cazurilor, profesorii nu sunt incluși printre cei care dau teste.
 - Butonul "Profesor" vă va permite să creați teste, să corectați teste, să vedeți teste planificate și să deschideți catalogul pentru elevi.
 
-![Secțiunea profesor.](profesor.png)
+![Secțiunea profesor.](http://vianuedu.lbi.ro/img/profesor.png)
 
 ---
 
@@ -89,11 +89,9 @@ Meniul principal pentru elev arată în acest fel:
 
 VianuEdu poate distribui exerciții, teste și lecții pentru elevi care pot fi vizualizate oricând.
 
-![Meniul pentru teste.](meniu_teste.png)
+![Meniul pentru teste.](http://vianuedu.lbi.ro/img/meniu_teste.png)
 
 Pentru fiecare, trebuie doar apăsat pe butonul corespunzător și se vor afișa toate exercițiile, testele și lecțiile disponibile în partea dreaptă a meniului principal.
-
-![O listă exemplu de teste.](lista_teste.png)
 
 **ATENȚIE!**
 
@@ -109,15 +107,15 @@ simplă și ușor de utilizat. În teste veți întâlni două feluri de întreb
 - întrebări text (de tip eseu sau explicație)
 Pe ecran veți vedea întrebarea, variantele, timpul rămas și numele testului.
 
-![O întrebare grilă](grila.png)
-![O întrebare normală](normal.png)
+![O întrebare grilă](http://vianuedu.lbi.ro/img/grila.png)
+![O întrebare normală](http://vianuedu.lbi.ro/img/normal.png)
 
 *OBSERVAȚIE*: Interfața de exerciții este identică, cu excepția timpului, care nu se scurge vreodată.
 
 După terminarea unui test, veți primi nota parțială, și anume nota acordată pentru întrebările grilă răspunse corect. Aceasta **nu** este nota finală, doar cea pentru întrebările grilă. Nota finală va fi acordată 
 după ce profesorul evaluează întrebările normale din test.
 
-![Nota parțială](nota_partiala.png)
+![Nota parțială](http://vianuedu.lbi.ro/img/nota_partiala.png)
 
 ---
 
@@ -129,18 +127,18 @@ Secțiunea Profesor conține zona în care puteți crea teste, vizualiza nota, c
 
 În secțiunea "Creează un test", veți vedea opțiunea de a crea un test, și vi se vor cere informații esențiale pentru crearea unui nou test (dată de evaluare, nume, număr de întrebări, etc.)
 
-![Fereastra "Creează un test"](creeaza_test.png)
+![Fereastra "Creează un test"](http://vianuedu.lbi.ro/img/creeaza_test.png)
 
 De asemenea, puteți vedea și orice test planificat, le puteți șterge, sau chiar duplica pentru a da la altă clasă, în secțiunea "Teste planificate". Acolo puteți vedea și un calendar cu testele viitoare.
 
-![Fereastra "Teste planificate"](teste_planificate.png)
+![Fereastra "Teste planificate"](http://vianuedu.lbi.ro/img/teste_planificate.png)
 
 În timpul ce creați un test, veți vedea o fereastră similară cu cea a elevilor, dar care poate fi editată ușor pentru a schimba aspectele fiecărei întrebări din test. Puteți modifica întrebarea, adăuga o imagine
 care se va atașa la întrebare, să schimbați numărul de variante pentru grilă și multe altele.
 
-![Fereastra de editare grilă](edit_grila.png)
+![Fereastra de editare grilă](http://vianuedu.lbi.ro/img/edit_grila.png)
 
-![Fereastra de editare normală](edit_normal.png)
+![Fereastra de editare normală](http://vianuedu.lbi.ro/img/edit_normal.png)
 
 După ce elevii vor trimite către server-ul VianuEdu răspunsurile, pentru teste, veți putea intra în secțiunea "Corectează un test" pentru a corecta testele trimise.
 
@@ -149,7 +147,7 @@ automat de către VianuEdu), veți primi de evaluat doar întrebări normale, de
 
 Pentru fiecare întrebare, veți putea citi răspunsul dat de către elev(ă), și întrebarea pe care au răspuns-o. Oferiți-le un punctaj de la 1 la 10 în dreapta și continuați la următorul răspuns. După ce toate răspunsurile sunt evaluate, se vor calcula toate notele în mod automat de către VianuEdu și afișate în interfața elevului sau în secțiunea "Catalog", regăsită lângă secțiunea de corectare a testelor.
 
-![Catalogul](catalog.png)
+![Catalogul](http://vianuedu.lbi.ro/img/catalog.png)
 
 În secțiunea "Catalog", veți vedea ultimele 4 note acordate elevilor din clasa pe care o alegeți.
 
@@ -159,7 +157,7 @@ Pentru fiecare întrebare, veți putea citi răspunsul dat de către elev(ă), �
 
 În fereastra "Setări" din meniul principal, veți putea modifica volumul aplicației și dimensiunea fontului în aceasta.
 
-![Setările](setari.png)
+![Setările](http://vianuedu.lbi.ro/img/setari.png)
 
 ---
 
